@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+x64/
+Debug/
+*.obj
+*.pdb
+
+# Geçici dosyalar
+temp_script.txt
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
